@@ -1,0 +1,106 @@
+part of '../../whats_new.dart';
+
+class PageViewBuild extends StatelessWidget {
+  final PageController controller;
+  final List<Map<String, dynamic>> newFeatures;
+  PageViewBuild({
+    super.key,
+    required this.controller,
+    required this.newFeatures,
+  });
+
+  final whatsNewCtrl = WhatsNewController.instance;
+  @override
+  Widget build(BuildContext context) {
+    return Flexible(
+      child: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 16.0),
+        child: PageView.builder(
+          controller: controller,
+          itemCount: newFeatures.length,
+          onPageChanged: (page) {
+            whatsNewCtrl.state.onboardingPageNumber.value = page;
+            whatsNewCtrl.state.currentPageIndex.value = page;
+          },
+          itemBuilder: (context, index) {
+            // splashCtrl.onboardingPageNumber.value =
+            //     newFeatures[index]['index'] + index;
+            return SingleChildScrollView(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  const Gap(16),
+                  newFeatures[index]['title'] == ''
+                      ? const SizedBox.shrink()
+                      : Center(
+                          child: Text(
+                            '${newFeatures[index]['title']}'.tr.replaceAll(
+                              ' ',
+                              '\n',
+                            ),
+                            style: AppTextStyles.titleLarge(
+                              height: 1.2,
+                              fontSize: 40,
+                              color: context.theme.canvasColor,
+                            ),
+                          ),
+                        ),
+                  newFeatures[index]['title'] == ''
+                      ? const SizedBox.shrink()
+                      : const Gap(8),
+                  newFeatures[index]['imagePath'] == ''
+                      ? const SizedBox.shrink()
+                      : Center(
+                          child: () {
+                            final imagePath =
+                                newFeatures[index]['imagePath'] as String;
+                            final imageWidth =
+                                context.customOrientation(
+                                      MediaQuery.of(context).size.width * 3 / 4,
+                                      MediaQuery.of(context).size.width * .3,
+                                    )
+                                    as double;
+                            if (imagePath.toLowerCase().endsWith('.svg')) {
+                              return SvgPicture.asset(
+                                imagePath,
+                                width: imageWidth,
+                              );
+                            }
+                            return Image.asset(imagePath, width: imageWidth);
+                          }(),
+                        ),
+                  newFeatures[index]['imagePath'] == ''
+                      ? const SizedBox.shrink()
+                      : const Gap(16),
+                  newFeatures[index]['details'] == ''
+                      ? const SizedBox.shrink()
+                      : Container(
+                          // height: 350.h,
+                          width: Get.width,
+                          alignment: Alignment.center,
+                          padding: const EdgeInsets.all(16.0),
+                          decoration: BoxDecoration(
+                            color: context.theme.colorScheme.surface.withValues(
+                              alpha: .3,
+                            ),
+                            borderRadius: const BorderRadius.all(
+                              Radius.circular(16),
+                            ),
+                          ),
+                          child: Text(
+                            '${newFeatures[index]['details']}'.tr,
+                            style: AppTextStyles.titleMedium(
+                              fontSize: 16.sp,
+                              color: context.theme.canvasColor,
+                            ),
+                          ),
+                        ),
+                ],
+              ),
+            );
+          },
+        ),
+      ),
+    );
+  }
+}
