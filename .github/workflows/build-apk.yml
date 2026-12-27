@@ -1,5 +1,18 @@
-name: Build APK
+name: Free Disk Space (Ubuntu)
+uses: jlumbroso/free-disk-space@main
+with:
+  tool-cache: false
+  android: false
+  dotnet: true
+  haskell: true
+  large-packages: false
+  docker-images: true
+  swap-storage: false
+    
+name: Clean Flutter build
+run: flutter clean
 
+name: Build APK
 on:
   workflow_dispatch:
 
