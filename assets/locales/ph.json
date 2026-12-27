@@ -1,0 +1,1813 @@
+{
+  "appName": "Qur'an Al-Karim - Aklatan ng Karunungan",
+  "@appName": {
+    "description": "appName",
+    "type": "text",
+    "placeholders": {}
+  },
+  "search_hint": "Maghanap sa Mga Talata ng Qur'an",
+  "@search_hint": {
+    "description": "search_hint",
+    "type": "text",
+    "placeholders": {}
+  },
+  "menu": "Menu",
+  "@menu": {
+    "description": "menu",
+    "type": "text",
+    "placeholders": {}
+  },
+  "notes": "Mga Tala",
+  "@notes": {
+    "description": "notes",
+    "type": "text",
+    "placeholders": {}
+  },
+  "note_title": "Pamagat",
+  "@note_title": {
+    "description": "note_title",
+    "type": "text",
+    "placeholders": {}
+  },
+  "add_new_note": "Magdagdag ng Bagong Tala",
+  "@add_new_note": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "note_details": "Mga Detalye ng Tala",
+  "@note_details": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "bookmarks": "Naka-save na Mga Bookmark",
+  "@bookmarks": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "bookmark_title": "Pangalan ng Bookmark",
+  "@bookmark_title": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "add_new_bookmark": "Magdagdag ng Bagong Bookmark",
+  "@add_new_bookmark": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "save": "I-save",
+  "@save": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "edit": "I-edit",
+  "@edit": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "azkar": "Hisn al-Muslim",
+  "@azkar": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "qibla": "Direksyon ng Qibla",
+  "@qibla": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "salat": "Mga Oras ng Pagdarasal",
+  "@salat": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "aya_count": "Bilang ng mga Talata",
+  "@aya_count": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "quran_sorah": "Surah",
+  "@quran_sorah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "about_us": "Tungkol sa Aplikasyon",
+  "@about_us": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "stop_title": "Waqf ng Qur'an - Aklatan ng Karunungan",
+  "@stop_title": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "about_app": "Ang app na \"Qur'an Al-Karim - Aklatan ng Karunungan\" ay isang komprehensibong app na nag-aalok ng iba't ibang tampok upang mapahusay ang karanasan sa pagbabasa at pag-aaral ng Qur'an. Ang ilan sa mga tampok na ito ay:",
+  "@about_app": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "about_app2": "Mga pangunahing tampok ng app:",
+  "@about_app2": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "about_app3": "۞ Moderno at madaling gamitin na interface: Makabagong at intuitive na disenyo na nagpapadali sa pag-navigate at pag-access sa lahat ng tampok, kasama ang bagong view para sa kalendaryo at kakayahang tingnan ang buong taunang kalendaryo.\n۞ Pag-ampon sa King Fahd Complex edition: Umaasa ang app sa edisyon ng King Fahd Complex para sa Mushaf, na kilala sa katumpakan at pagiging mapagkakatiwalaan.\n۞ Interaktibo at komprehensibong pagbasa: Flexible na karanasan sa pagbasa—mushaf (pahina) mode o single-ayah mode—na may ganap na pakikipag-ugnayan sa teksto.\n۞ Mas pinahusay na pakikinig: Pakikinig sa mga ayah at surah sa boses ng mga piling qari, may tampok na pagpapakita ng kasalukuyang mga ayah habang tumutugtog, at kakayahang pakinggan ang bawat salita nang hiwalay para sa mas mahusay na pagkatuto.\n۞ Mabilis na paghahanap at pag-navigate: Agarang paghahanap sa mga talata ng Qur'an na may direktang paglipat sa nais na surah o pahina, at maayos na paglipat sa pagitan ng mga surah.\n۞ Tafsir at Islamikong aklatan: Pag-access sa koleksyon ng tafsir at mga salin, kasama ang integrated na Islamikong aklatan na may mga aklat ng Hadith at Tafsir.\n۞ Tajwid at mga patakaran nito: Malinaw na pagpapakita ng tajwid at mga patakaran nito, kasama ang pagdagdag ng Sampung Qira'at upang palawakin ang pag-unawa sa mga paraan ng pagbigkas.\n۞ Mas advanced na pagsusuring pangwika: Ipinapakita ang tasreef at i'rab para sa bawat salita upang mas maunawaan ang mga kahulugang pangwika sa Qur'an.\n۞ Magkakatulad na mga talata: Espesyal na tampok para ipakita ang magkakatulad na mga talata upang mapadali ang pagmememorya at pagrepaso.\n۞ Pamamahala sa pagbasa at pagmememorya: Pagdaragdag ng mga bookmark para sa mga ayah at pahina upang madaling balikan anumang oras.\n۞ Pagbasa ng mga marka ng waqf: Paglilinaw ng mga tanda ng waqf upang makatulong sa tamang pagbasa.\n۞ Adhkar (Hisn al-Muslim): Kumpletong seksyon para sa adhkar na may paborito at mabilis na pag-navigate sa mga seksyon.\n۞ Pag-customize ng display: Suporta sa pagpapalit ng color themes, kabilang ang dark mode, para sa komportableng karanasan sa pagbasa.\n۞ Pag-download at offline na paggamit: Maaaring i-download ang mga surah at pakinggan sa ibang oras nang walang internet.\n\nGinagawang ng mga tampok na ito ang app na \"Qur'an Al-Karim - Aklatan ng Karunungan\" bilang isang pinagsamang plataporma na nag-uugnay ng pagbasa, pakikinig, tafsir, at pagkatuto, upang maghatid ng mayamang karanasang espiritwal at pang-edukasyon na madaling gamitin.",
+  "@about_app3": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "email": "Makipag-ugnayan sa Amin",
+  "@email": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "select_player": "Pumili ng Qari",
+  "@select_player": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "delete": "Tanggalin",
+  "@delete": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "page": "Pahina",
+  "@page": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "search_word": "Maghanap ng Ayat",
+  "@search_word": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "search_description": "Maaari mong hanapin ang lahat ng mga talata sa Qur'an, i-type lamang ang isang salita mula sa talata.",
+  "@search_description": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "fontSize": "Baguhin ang Laki ng Font",
+  "@fontSize": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "waqfName": "Mga Marka ng Waqf",
+  "@waqfName": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tajweedRules": "Mga Patakaran ng Tajweed",
+  "@tajweedRules": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardTitle1": "Madaling Interface",
+  "@onboardTitle1": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardDesc1": "- Madaling maghanap ng Ayat.\n- Palitan ang wika.\n- Makinig sa pahina.\n- Palitan ang Qari.",
+  "@onboardDesc1": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardTitle2": "Ipakita ang Tafsir",
+  "@onboardTitle2": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardDesc2": "Maaari mong basahin ang tafsir ng bawat ayat sa pamamagitan ng paghatak sa menu pataas.",
+  "@onboardDesc2": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardTitle3": "Mga Pagpipilian sa Pag-click",
+  "@onboardTitle3": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardDesc3": "1- Kapag nag-double click, ang pahina ay mag-zoom in.\n2- Kapag matagal na pinindot, lalabas ang opsyon para sa pag-save ng pahina.\n3- Kapag isang beses na pinindot, lilitaw ang mga menu.",
+  "@onboardDesc3": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "green": "Berdeng Tema",
+  "@green": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "brown": "Kayumangging Tema",
+  "@brown": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dark": "Madilim na Tema",
+  "@dark": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "azkarfav": "Mga Paboritong Dhikr",
+  "@azkarfav": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "searchAzkar": "Maghanap ng dhikr...",
+  "@searchAzkar": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "noAzkarResults": "Walang nahanap",
+  "@noAzkarResults": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "themeTitle": "Piliin ang Tema",
+  "@themeTitle": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "sorah": "Surah",
+  "@sorah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "part": "Bahagi",
+  "@part": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "langChange": "Palitan ang Wika",
+  "@langChange": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafChange": "Piliin ang Tafsir",
+  "@tafChange": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafIbnkatheerN": "Tafsir ni Ibn Katheer",
+  "@tafIbnkatheerN": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafBaghawyN": "Tafsir ni Al-Baghawy",
+  "@tafBaghawyN": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafQurtubiN": "Tafsir ni Al-Qurtubi",
+  "@tafQurtubiN": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafSaadiN": "Tafsir ni As-Sa'di",
+  "@tafSaadiN": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafTabariN": "Tafsir ni At-Tabari",
+  "@tafTabariN": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafIbnkatheerD": "Tafsir ng Maluwalhating Qur'an",
+  "@tafIbnkatheerD": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafBaghawyD": "Ma'alim At-Tanzil",
+  "@tafBaghawyD": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafQurtubiD": "Al-Jami' li Ahkam Al-Qur'an",
+  "@tafQurtubiD": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafSaadiD": "Tafsir Karim Ar-Rahman sa Pagsasalin ng Salita ng Al-Mannan",
+  "@tafSaadiD": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafTabariD": "Jami' Al-Bayan sa Pagsasalin ng Qur'an",
+  "@tafTabariD": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "appLang": "Wika ng Aplikasyon",
+  "@appLang": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "setting": "Mga Setting",
+  "@setting": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader1": "Abdul Basit",
+  "@reader1": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader2": "Muhammad Al-Menshawy",
+  "@reader2": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader3": "Mahmoud Al-Hosary",
+  "@reader3": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader4": "Ahmed Al-Ajmi",
+  "@reader4": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader5": "Maher Al-Muaiqly",
+  "@reader5": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader6": "Saud Al-Shuraim",
+  "@reader6": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader7": "Saad Al-Ghamdi",
+  "@reader7": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader8": "Mustafa Al-Azzawi",
+  "@reader8": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader9": "Nasser Al-Qatami",
+  "@reader9": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader10": "Qader Al-Kurdi",
+  "@reader10": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader11": "Sherzade Taher",
+  "@reader11": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader12": "Abdulrahman Al-Awsi",
+  "@reader12": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader13": "Wadih Al-Yamani",
+  "@reader13": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader14": "Yasser Al-Dosari",
+  "@reader14": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader15": "Abdullah Al-Juhani",
+  "@reader15": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader16": "Fares Abbad",
+  "@reader16": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader17": "Mohammad Ayoub",
+  "@reader17": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader18": "Maher Al-Muaiqly - may Tajweed",
+  "@reader18": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader19": "Ahmad Al-Nufais - may Tajweed",
+  "@reader19": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader20": "Yasser Al-Dosari - may Tajweed",
+  "@reader20": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader21": "Ali Jaber",
+  "@reader21": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "alheekmahlib": "Aklatan ng Karunungan",
+  "@alheekmahlib": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "backTo": "Bumalik sa",
+  "@backTo": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "next": "Susunod",
+  "@next": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "start": "Simulan",
+  "@start": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "quranPages": "Qur'an (Mga Pahina)",
+  "@quranPages": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "quranText": "Qur'an (Mga Talata)",
+  "@quranText": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafsir": "Tafsir",
+  "@tafsir": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "allJuz": "Mga Bahagi",
+  "@allJuz": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "copyAzkarText": "Na-kopya ang Dhikr",
+  "@copyAzkarText": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "addBookmark": "Naidagdag ang bookmark",
+  "@addBookmark": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "deletedBookmark": "Nabura ang bookmark!",
+  "@deletedBookmark": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "deletedReminder": "Nabura ang paalala!",
+  "@deletedReminder": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "fillAllFields": "Paki-punan ang lahat ng mga field!",
+  "@fillAllFields": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "version": "Bersyon",
+  "@version": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "share": "Ibahagi ang App",
+  "@share": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "facebook": "Sundan kami sa Facebook",
+  "@facebook": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "addZekrBookmark": "Naidagdag ang Dhikr sa mga paborito",
+  "@addZekrBookmark": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "deletedZekrBookmark": "Nabura ang Dhikr mula sa mga paborito!",
+  "@deletedZekrBookmark": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "pageNo": "Numero ng Pahina",
+  "@pageNo": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "lastRead": "Huling Binasa",
+  "@lastRead": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "copyAyah": "Na-kopya ang Ayat",
+  "@copyAyah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "copyTafseer": "Na-kopya ang Tafsir",
+  "@copyTafseer": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "online": "Online",
+  "@online": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "download": "I-download",
+  "@download": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "noInternet": "Hindi nakakonekta ang device sa internet!",
+  "@noInternet": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "mobileDataAyat": "Paalala: Gumagamit ka ng mobile data para mag-download ng mga ayat!",
+  "@mobileDataAyat": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "mobileDataSurahs": "Paalala: Gumagamit ka ng mobile data para mag-download ng mga surah!",
+  "@mobileDataSurahs": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "mobileDataListen": "Paalala: Gumagamit ka ng mobile data para makinig sa mga surah!",
+  "@mobileDataListen": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "choiceAyah": "Paki-pili ang ayat muna!",
+  "@choiceAyah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "stopSigns": "Mga Palatandaan ng Waqf",
+  "@stopSigns": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "aboutApp": "Tungkol sa Aplikasyon",
+  "@aboutApp": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "readMore": "Magbasa ng Higit Pa",
+  "@readMore": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "readLess": "Magbasa ng Mas Kaunti",
+  "@readLess": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "ok": "Sige",
+  "@ok": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "cancel": "Kanselahin",
+  "@cancel": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "searchToSurah": "Hanapin ang Surah",
+  "@searchToSurah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "addReminder": "Magdagdag ng Paalala",
+  "@addReminder": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "lastListen": "Huling Pakikinig",
+  "@lastListen": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "hizb": "Hizb",
+  "@hizb": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "shareText": "Bilang Teksto",
+  "@shareText": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "shareImage": "Bilang Larawan",
+  "@shareImage": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "shareAudio": "Bilang Audio",
+  "@shareAudio": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "shareImageWTrans": "Bilang Larawan na may Karagdagang Nilalaman",
+  "@shareImageWTrans": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "shareTrans": "Paalala: Ang pagbabahagi ng tafsir bilang imahe ay sinusuportahan lamang ang Tafsir As-Sa'di dahil hindi mahaba ang tafsir.",
+  "@shareTrans": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "translation": "Pagsasalin",
+  "@translation": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "search": "Maghanap",
+  "@search": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "surahsList": "Listahan ng Surah",
+  "@surahsList": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "bookmarksList": "Listahan ng mga Bookmark",
+  "@bookmarksList": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "copy": "Kopyahin",
+  "@copy": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "shareTafseer": "Ibahagi",
+  "@shareTafseer": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "addToBookmark": "Idagdag sa Bookmark",
+  "@addToBookmark": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "repeatSurah": "Ulitin ang Surah",
+  "@repeatSurah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "pauseSurah": "I-pause ang Surah",
+  "@pauseSurah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "replaySurah": "I-replay ang Surah",
+  "@replaySurah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "skipToPrevious": "Nakaraang Surah",
+  "@skipToPrevious": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "deletedPlayList": "Na-delete na ang playlist",
+  "@deletedPlayList": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "createPlayList": "Gumawa ng Playlist",
+  "@createPlayList": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "playList": "Mga Playlist",
+  "@playList": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "playListName": "Isulat ang Pangalan ng Playlist",
+  "@playListName": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "from": "Mula",
+  "@from": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "to": "Patungo",
+  "@to": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "surah": "Surah",
+  "@surah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "chooseSurah": "Pumili ng Surah",
+  "@chooseSurah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "segments": "Mga Bahagi",
+  "@segments": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "addSegment": "Magdagdag ng Bahagi",
+  "@addSegment": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "repeatCount": "Bilang ng Pag-uulit",
+  "@repeatCount": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "sleepTimer": "Timer ng Pagtulog",
+  "@sleepTimer": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "hour": "Oras",
+  "@hour": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "minutes": "Minuto",
+  "@minutes": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "of": "ng",
+  "@of": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "quran": "Ang Qur'an",
+  "@quran": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "quranAudio": "Audio Mushaf",
+  "@quranAudio": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "startScreen": "Pangunahing Screen",
+  "@startScreen": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "selectScreen": "Piliin ang Pangunahing Screen",
+  "@selectScreen": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dailyZeker": "Panalangin ng Araw",
+  "@dailyZeker": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "lang": "Arabic",
+  "@lang": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "juz": "Juz",
+  "@juz": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "sajda": "Sajdah",
+  "@sajda": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "pages": "Mga Pahina",
+  "@pages": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "ayahs": "Mga Ayah",
+  "@ayahs": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "eidGreetingContent": "Nawa'y tanggapin ng Allah ang ating pag-aayuno, mga dasal, at mabubuting gawa.",
+  "@eidGreetingContent": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "eidGreetingContent2": "Nawa'y mas maging malapit ka sa Allah bawat taon.",
+  "@eidGreetingContent2": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "eidGreetingTitle": "Eid Mubarak",
+  "@eidGreetingTitle": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "ramadhanMubarak": "Ramadhan Mubarak",
+  "@ramadhanMubarak": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "home": "Pangunahing Pahina",
+  "@home": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "skip": "Laktawan",
+  "@skip": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "What's New": "Ano ang Bago",
+  "@What's New": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "ourApps": "Aming mga Aplikasyon",
+  "@ourApps": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "choseQuran": "Piliin ang Paraan ng Pagbabasa",
+  "@choseQuran": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "blueMode": "Asul",
+  "@blueMode": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "brownMode": "Kayumanggi",
+  "@brownMode": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "oldMode": "Luma",
+  "@oldMode": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "darkMode": "Madilim",
+  "@darkMode": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Sunday": "Linggo",
+  "@Sunday": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Monday": "Lunes",
+  "@Monday": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Tuesday": "Martes",
+  "@Tuesday": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Wednesday": "Miyerkules",
+  "@Wednesday": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Thursday": "Huwebes",
+  "@Thursday": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Friday": "Biyernes",
+  "@Friday": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Saturday": "Sabado",
+  "@Saturday": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "RemainsUntilTheEndOf": "Natitira hanggang sa katapusan ng",
+  "@RemainsUntilTheEndOf": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Muharram": "Muharram",
+  "@Muharram": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Safar": "Safar",
+  "@Safar": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Rabi' Al-Awwal": "Rabi' Al-Awwal",
+  "@Rabi' Al-Awwal": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Rabi' Al-Thani": "Rabi' Al-Thani",
+  "@Rabi' Al-Thani": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Jumada Al-Awwal": "Jumada Al-Awwal",
+  "@Jumada Al-Awwal": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Jumada Al-Thani": "Jumada Al-Thani",
+  "@Jumada Al-Thani": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Rajab": "Rajab",
+  "@Rajab": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Sha'aban": "Sha'aban",
+  "@Sha'aban": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Ramadan": "Ramadan",
+  "@Ramadan": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Shawwal": "Shawwal",
+  "@Shawwal": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Dhu Al-Qi'dah": "Dhu Al-Qi'dah",
+  "@Dhu Al-Qi'dah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Dhu Al-Hijjah": "Dhu Al-Hijjah",
+  "@Dhu Al-Hijjah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Day": "Araw",
+  "@Day": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Days": "Mga Araw",
+  "@Days": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "hijriNote": "Paalala: Mangyaring tandaan na maaaring may bahagyang pagkakaiba sa tinukoy na mga oras dahil ang kalendaryong Hijri ay batay sa aktwal na pagmamasid ng bagong buwan. Sinisikap naming tiyakin ang kawastuhan ng mga ipinahayag na petsa, na isinasaalang-alang na maaayos ang kalendaryo kapag nakita ang bagong buwan.",
+  "@hijriNote": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "AH": "Hijrah",
+  "@AH": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Fajr": "Fajr",
+  "@Fajr": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Dhuhr": "Dhuhr",
+  "@Dhuhr": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Asr": "Asr",
+  "@Asr": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Maghrib": "Maghrib",
+  "@Maghrib": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Isha": "Isha",
+  "@Isha": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Last Third": "Huling Ikatlong Bahagi",
+  "@Last Third": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Middle of the Night": "Kalagitnaan ng Gabi",
+  "@Middle of the Night": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Sunrise": "Pagsikat ng Araw",
+  "@Sunrise": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafsirLibrary": "Aklatan ng Tafsir",
+  "@tafsirLibrary": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "allBooks": "Lahat ng Aklat",
+  "@allBooks": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "myLibrary": "Aking Aklatan",
+  "@myLibrary": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "bookmark": "Mga Bookmark",
+  "@bookmark": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "chapterBook": "Mga Kabanata ng Aklat",
+  "@chapterBook": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "aboutBook": "Tungkol sa Aklat",
+  "@aboutBook": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "khatmah": "Khatmah",
+  "@khatmah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "createKhatmah": "Lumikha ng Khatmah",
+  "@createKhatmah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "khatmahName": "Pangalan ng Khatmah",
+  "@khatmahName": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "addKhatmah": "Idagdag ang Khatmah",
+  "@addKhatmah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "duration": "Tagal",
+  "@duration": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "divisionBySahabah": "Pagkakahati ayon sa Sahabah",
+  "@divisionBySahabah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "choiceColor": "Piliin ang Kulay",
+  "@choiceColor": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "searchInBooks": "Maghanap sa Mga Aklat",
+  "@searchInBooks": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "hasPassed": "Lumipas Na",
+  "@hasPassed": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "downloading": "Nagda-download...",
+  "@downloading": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "startHijriYear": "Simula ng Taong Hijri",
+  "@startHijriYear": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reminderToFastTasoo'a": "Paalala sa Pag-aayuno ng Tasoo'a",
+  "@reminderToFastTasoo'a": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reminderToFastAshura": "Paalala sa Pag-aayuno ng Ashura",
+  "@reminderToFastAshura": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "ramadhan": "Buwan ng Ramadan",
+  "@ramadhan": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "nightOfQadir": "Paalala para sa Gabi ng Laylatul Qadr",
+  "@nightOfQadir": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "EidAl-Fitr": "Eid Al-Fitr",
+  "@EidAl-Fitr": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "sexShawwal": "Paalala sa Pag-aayuno ng Anim na Araw ng Shawwal",
+  "@sexShawwal": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "arafahReminder": "Paalala sa Pag-aayuno ng Araw ng Arafah",
+  "@arafahReminder": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tenDaysOfDhul-Hijjah": "Sampung Araw ng Dzulhijjah",
+  "@tenDaysOfDhul-Hijjah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "EidAl-Adha": "Eid Al-Adha",
+  "@EidAl-Adha": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "choiceBackgroundColor": "Piliin ang Kulay ng Background",
+  "@choiceBackgroundColor": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reset": "I-reset",
+  "@reset": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Medinan": "Madaniyah",
+  "@Medinan": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Meccan": "Makkiyah",
+  "@Meccan": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "surahNames": "Mga Pangalan ng Surah",
+  "@surahNames": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "aboutSurah": "Tungkol sa Surah",
+  "@aboutSurah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "notification": "Mga Abiso",
+  "@notification": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "noNotifications": "Walang Mga Abiso",
+  "@noNotifications": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reminders": "Mga Paalala",
+  "@reminders": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "customReminder": "Pasadyang Paalala",
+  "@customReminder": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "addMore": "Magdagdag Pa",
+  "@addMore": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "What'sNewDetails15": "۞ Pinabuti ang Tasmee' sa seksyon ng Quran Teacher, kasama ang mga bagong opsyon para itakda ang kahigpitan ng Tasmee'.\n۞ Naayos ang problema sa pagpili ng Pangunahing Screen.\n۞ Idinagdag ang bagong font.\n۞ Mga pagpapabuti sa performance.",
+  "@What'sNewDetails15": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "chooseDhekr": "Piliin ang Dzikr",
+  "@chooseDhekr": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "selectTime": "Pumili ng oras ng paalala",
+  "@selectTime": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "downloadBookFirst": "Mangyaring i-download muna ang libro.",
+  "@downloadBookFirst": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "lastDayOf": "Huling araw ng buwan",
+  "@lastDayOf": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "booksDownloaded": "Na-download na ang libro.",
+  "@booksDownloaded": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "booksDeleted": "Na-delete na ang libro.",
+  "@booksDeleted": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "noBooksDownloaded": "Wala ka pang na-download na libro.",
+  "@noBooksDownloaded": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "notifyQuranBody": "Huminto ka sa pahina @currentPageNumber sa Quran, gusto mo bang ipagpatuloy?",
+  "@notifyQuranBody": {
+    "type": "text",
+    "placeholders": {
+      "currentPageNumber": {}
+    }
+  },
+  "notifyAdhkarBody": "Huwag kalimutang basahin ang @adhkarType",
+  "@notifyAdhkarBody": {
+    "type": "text",
+    "placeholders": {
+      "adhkarType": {}
+    }
+  },
+  "notifyBooksBody": "Huwag kalimutang ipagpatuloy ang pagbabasa ng aklat @bookName",
+  "@notifyBooksBody": {
+    "type": "text",
+    "placeholders": {
+      "bookName": {}
+    }
+  },
+  "notifyListenBody": "Huwag kalimutang ipagpatuloy ang pakikinig sa mga surah",
+  "@notifyListenBody": {
+    "type": "text",
+    "placeholders": {
+      "bookName": {}
+    }
+  },
+  "smartReminders": "Matalinong mga paalala",
+  "@smartReminders": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "smartRemindersDesc": "Isang banayad na pang-araw-araw na paalala na umaangkop sa iyong gawi sa pagbasa",
+  "@smartRemindersDesc": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reminderTime": "Oras ng paalala",
+  "@reminderTime": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "autoTime": "Awtomatiko (matalino)",
+  "@autoTime": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "quietHours": "Oras ng katahimikan",
+  "@quietHours": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "digestContent": "Nilalaman ng paalala",
+  "@digestContent": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "continueReading": "Ipagpatuloy ang pagbasa",
+  "@continueReading": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "khatmaRemainingDays": "Ang iyong khatma: @done sa @total na araw na natapos",
+  "@khatmaRemainingDays": {
+    "type": "text",
+    "placeholders": {
+      "done": {},
+      "total": {}
+    }
+  },
+  "lastSearch": "Huling Paghahanap",
+  "@lastSearch": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "ashura": "Ashura",
+  "@ashura": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "arafah": "Araw ng Arafah",
+  "@arafah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "editHijriDay": "I-edit ang Araw ng Hijri",
+  "@editHijriDay": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "defaultFontText": "Default na Font",
+  "@defaultFontText": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "downloadedFontsText": "Font ng Qur'an",
+  "@downloadedFontsText": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "fonts": "Mga Font",
+  "@fonts": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "fontsNotes": "Para sa mas magandang karanasan at perpektong hitsura ng Qur'an, mangyaring i-download ang mga font nito.",
+  "@fontsNotes": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "calenderSettings": "Mga Setting ng Kalendaryo",
+  "@calenderSettings": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "islamicCalendar": "Kalendaryong Islamik",
+  "hijriCalendar": "Kalendaryong Hijri",
+  "calendar": "Kalendaryo",
+  "events": "Mga Evento",
+  "year": "Taon",
+  "month": "Buwan",
+  "hijri": "Hijri",
+  "Sun": "Lin",
+  "@Sun": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Mon": "Lun",
+  "@Mon": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Tue": "Mar",
+  "@Tue": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Wed": "Miy",
+  "@Wed": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Thu": "Huw",
+  "@Thu": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Fri": "Biy",
+  "@Fri": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Sat": "Sab",
+  "@Sat": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "manager_ayah_downloads": "Pamahalaan ang mga Download ng Ayah",
+  "load_error": "Hindi ma-load ang datos para sa salitang ito.",
+  "no_data": "Walang datos para sa salitang ito.",
+  "recitations": "Mga Pagbigkas",
+  "tasreef": "Pagbabanghay",
+  "eerab": "I'rab",
+  "unavailableDataTemplate": "Hindi pa na-download sa device na ito ang datos ng @kind",
+  "@unavailableDataTemplate": {
+    "type": "text",
+    "placeholders": {
+      "kind": {}
+    }
+  },
+  "mushafOrthographicMarks": "Mga Diakritiko ng Mushaf",
+  "bookRemovedFromLastRead": "Inalis ang aklat sa Huling Binasa",
+  "hadiths": "Mga Hadith",
+  "sixthBooks": "Anim na Aklat",
+  "ninthBooks": "Siyam na Aklat",
+  "noHadithBooks": "Walang na-download na mga aklat ng Hadith sa device na ito.",
+  "noTafsirBooks": "Walang na-download na mga aklat ng Tafsir sa device na ito.",
+  "noBooks": "Walang mga aklat.",
+  "bookJuz": "Mga Bahagi ng Aklat",
+  "downloadBookFirstToSeeTheContents": "Paki-download muna ang aklat para makita ang nilalaman",
+  "chapter": "Kabanata",
+  "goToStartOfJuz": "Pumunta sa simula ng bahagi",
+  "noBooksReadedYet": "Wala ka pang nababasang anumang aklat.",
+  "noBooksFoundForSearch": "Walang nahanap na mga libro.",
+  "islamicLibrary": "Aklatang Islamiko",
+  "tajweed": "May Tajweed",
+  "useEnglishNumbers": "Gumamit ng mga numerong Ingles",
+  "changeTafsir": "Palitan ang Tafsir",
+  "mutashabihat": "Magkakatulad na mga talata",
+  "no_mutashabihat": "Walang magkakatulad na parirala para sa ayah na ito",
+  "browse_mutashabihat": "I-browse ang magkakatulad",
+  "mutashabihat_in": "Magkakatulad sa",
+  "repeated": "Pag-uulit",
+  "times": "beses",
+  "surahs": "Mga Surah",
+  "ayah": "Ayah",
+  "tajweedUnavailableText": "Hindi pa na-download ang data ng mga tuntunin ng tajweed.",
+  "tajweedSurahNumberErrorText": "Hindi matukoy ang numero ng surah",
+  "tajweedLoadErrorText": "Hindi ma-load ang data ng mga tuntunin ng tajweed",
+  "tajweedNoDataText": "Walang data ng tajweed para sa ayah na ito.",
+  "twoDays": "Dalawang araw",
+  "searchInBook": "Maghanap sa aklat",
+  "autoScrollSettings": "Mga setting ng awtomatikong pag-scroll",
+  "stopCondition": "Huminto sa:",
+  "pageCount": "Bilang ng mga pahina:",
+  "speed": "Bilis:",
+  "slow": "Mabagal",
+  "fast": "Mabilis",
+  "nextHizb": "Susunod na Hizb",
+  "nextJuz": "Susunod na Juz",
+  "manual": "Manwal",
+  "tabsira": "Tabsira",
+  "readProgress": "Progreso sa pagbabasa",
+  "tableOfContents": "Talaan ng mga Nilalaman",
+  "downloadError": "May naganap na error sa pag-download",
+  "aqeedah": "Aqeedah",
+  "midadDescription": "Kasamahan mo sa paghahanap ng kaalaman",
+  "downloadSections": "I-download ang mga seksyong gusto mong hanapin",
+  "quranTafsir": "Quran at Tafsir",
+  "quranTafsirDescription": "Mga talata ng Quran kasama ang limang pinakatanyag na aklat ng Tafsir",
+  "hadith": "Hadith",
+  "hadithsDescription": "Mga hadith ng Propeta mula sa pinakatanyag na aklat ng hadith: Sahih al-Bukhari, Sahih Muslim, Sunan Abi Dawud, Jami' at-Tirmidhi, Sunan an-Nasa'i, at Sunan Ibn Majah",
+  "aqeedahDescription": "Mga aklat tungkol sa Aqeedah, Tawheed, at Iman",
+  "fiqh": "Fiqh",
+  "fiqhDescription": "Mga aklat tungkol sa Islamic jurisprudence at mga patakaran",
+  "seerah": "Seerah at Kasaysayan",
+  "seerahDescription": "Talambuhay ng Propeta ﷺ at kasaysayan ng Islam",
+  "noResultsFound": "Hindi ako nakahanap ng anuman tungkol sa paksang ito",
+  "tryDifferentQuery": "Subukang muling ipahayag ang iyong tanong o gumamit ng ibang salita",
+  "startSearchPrompt": "Magsimulang maghanap ng anumang Islamic na paksa...",
+  "initializingMidad": "Sinisimulan ang Midad...",
+  "initializingMidadDesc": "Maaaring tumagal ng ilang minuto sa unang pagkakataon habang inihahanda ang modelo at data.",
+  "askMidad": "Tanungin ang Midad...",
+  "askNow": "Magtanong na",
+  "midadNote": "Ang modelong 'Midad' ay nagpapakita ng mga resulta at impormasyong nakuha mula sa mga Islamic na aklat at sanggunian, may kakayahang pumunta sa orihinal na pinagmulan at basahin ang buong paksa mula sa kaugnay na aklat.\nAng modelo ay naglalayong pasimplehin ang pananaliksik at pag-access sa Islamic na nilalaman, at hindi inilaan para sa pag-isyu ng mga fatwa o relihiyosong patakaran.\nPara sa mga relihiyosong usapin at fatwa, mangyaring kumonsulta sa mga kwalipikadong iskolar.",
+  "sections": "Mga Seksyon",
+  "all": "Lahat",
+  "none_sections": "Walang seksyon",
+  "midadWelcome": "Midad — Ang Tinta Mo sa Paghahanap ng Kaalaman\n(Ang matalinong paghahanap ay nasa pag-unlad pa. Pinapahalagahan namin ang iyong pag-unawa habang patuloy namin itong pinapabuti.)",
+  "midadWelcomeDesc": "Isang matalinong search engine sa mga pinagkukunan ng Islamikong kaalaman, na tumutulong sa iyo na mahanap ang kailangan mo mula sa Quran, Tafsir, Hadith, at mga Islamikong aklat.",
+  "midadSelectSections": "Pumili ng seksyon kung saan mo gustong maghanap upang magsimula.",
+  "midadLaterHint": "Maaari mong i-download ang karagdagang seksyon mamaya sa Mga Setting.",
+  "downloadAll": "I-download Lahat",
+  "chatHistory": "History ng Chat",
+  "noChatHistory": "Walang nakaraang chat",
+  "clearAllHistory": "I-clear Lahat",
+  "deleteChat": "I-delete",
+  "resultCount": "resulta",
+  "hours": "oras",
+  "days": "araw",
+  "searchingText": "Naghahanap sa mga pamagat ng kabanata at nilalaman ng mga na-download na libro... Ipapakita ang mga resulta sa lalong madaling panahon.",
+  "fontFamilyTitle": "Pumili ng Font",
+  "playpenFont": "Playpen",
+  "naskhFont": "Naskh",
+  "kufiFont": "Kufi",
+  "thmanyahFont": "Thmanyah",
+  "asul_el-feqh": "Prinsipyo ng Hurisprudensya",
+  "eulum_alfiqh_wal_awaeid_alfiqhia": "Agham ng Hurisprudensya at mga Panuntunan",
+  "fegh_hanafi": "Hanafi Hurisprudensya",
+  "fegh_maliki": "Maliki Hurisprudensya",
+  "fegh_shafii": "Shafi'i Hurisprudensya",
+  "fegh_hanbali": "Hanbali Hurisprudensya",
+  "general_fegh": "Pangkalahatang Hurisprudensya",
+  "fegh_masayil": "Isyung Hurisprudensyal",
+  "alsiyasat_alshareiat_walqada": "Pulitikang Islamiko at Hudikatura",
+  "alfarayid_walwasaya": "Pagmamana at Huling Hiling",
+  "alraqayiq_waladab_waladhkar": "Asketismo, Magandang Asal at mga Panalangin",
+  "alsiyrat_alnabawia": "Buhay ng Propeta",
+  "shareRange": "Ibahagi ang maraming talata",
+  "@shareRange": {},
+  "fromAyah": "Mula sa talata",
+  "@fromAyah": {},
+  "toAyah": "Hanggang talata",
+  "@toAyah": {},
+  "history": "Kasaysayan",
+  "meaning": "Kahulugan ng salita",
+  "booksCount": "Bilang ng mga aklat",
+  "altarajim_waltabaqat": "Mga talambuhay at henerasyon",
+  "feedback": "Puna",
+  "feedback_subtitle": "Ibahagi ang iyong puna o iulat ang isang isyu",
+  "send_feedback": "Ipadala ang Puna",
+  "feedback_message_hint": "Isulat ang iyong mensyo dito...",
+  "feedback_contact_optional": "Email ng kontak (opsyonal)",
+  "feedback_sent_success": "Matagumpay na naipadala ang iyong puna!",
+  "feedback_sent_error": "Hindi mapadala ang puna. Subukang muli.",
+  "feedback_queued": "Your feedback will be sent automatically once the connection is back",
+  "my_feedback": "Aking Puna",
+  "no_feedback_yet": "Wala ka pang naisabing puna",
+  "feedback_reply_hint": "Magsulat ng follow-up...",
+  "feedback_reply_title": "Sagot ng Admin",
+  "feedback_status_planned": "Nakaplano",
+  "feedback_status_in_progress": "Kasalukuyang isinasagawa",
+  "feedback_status_complete": "Tapos na",
+  "feedback_admin_role": "Admin",
+  "feedback_you_role": "Ako",
+  "characters_remaining": "natitirang karakter",
+  "feedback_new_reply": "Bagong sagot sa iyong puna",
+  "retry": "Subukang muli",
+  "feedback_pick_images": "Mga Larawan",
+  "feedback_pick_video": "Video",
+  "feedback_remove_file": "Alisin",
+  "feedback_max_files": "Hanggang 5 file",
+  "feedback_file_too_large": "Masyadong malaki ang file",
+  "feedback_invalid_type": "Hindi supportadong uri ng file",
+  "feedback_uploading": "Ina-upload...",
+  "feedback_add_media": "Magdagdag ng media",
+  "shuruh_al-hadiths": "Mga paliwanag ng Hadith",
+  "assistantMode": "AI Assistant",
+  "semanticMode": "Semantic na Paghahanap",
+  "askAssistant": "Tanungin ang assistant...",
+  "assistantWelcome": "AI Assistant ng Quran at Agham Nito",
+  "assistantWelcomeDesc": "Isang assistant na dalubhasa sa Banal na Quran at sa mga agham nito (tafsir, grammar, morphology, mga dahilan ng paghahayag, mga pagbasa). Magtanong sa anumang anyo at gagamitin ko ang mga pinagkakatiwalaang pinagmulan upang sumagot.",
+  "unifiedWelcomeDesc": "Ang iyong katulong sa Quran, sa mga agham nito, at sa mga Islamikong seksyon (Hadith, Fiqh, Aqeedah, Seerah). Magtanong sa anumang anyo at maghahanap ako sa dalawang pinagkakatiwalaang pinagmulan at babanggit ang mga teksto tulad ng pagkakasulat.",
+  "quotationAyah": "Talata ng Quran",
+  "quotationHadith": "Propetikong hadith",
+  "quotationTafsir": "Tafsir",
+  "quotationScholar": "Sinabi ng iskolar",
+  "quotationFiqh": "Teksto ng Fiqh",
+  "quotationAqeedah": "Teksto ng Aqeedah",
+  "quotationSeerah": "Seerah at kasaysayan",
+  "quotationOther": "Pinakitang teksto",
+  "fetchingFullText": "Kinukuha ang buong teksto...",
+  "showFullText": "Ipakita ang buong teksto",
+  "navigateToBook": "Pumunta sa aklat",
+  "justNow": "Ngayon",
+  "timeAgo": "@value ang nakalipas",
+  "thinking": "Nagiisip...",
+  "callingTool": "Tinatawag ang @tool...",
+  "clearChat": "I-clear ang chat",
+  "assistantError": "Hindi makuha ang sagot. Pakisubukang muli.",
+  "messages": "mensahe",
+  "copyAnswer": "Nakopya ang sagot",
+  "newChat": "Bagong chat",
+  "freeUnlimited": "Libre at walang limitasyon",
+  "selectModel": "Pumili ng model",
+  "fallbackNotice": "Awtomatikong lumipat sa @model (hindi available ang naunang model)",
+  "slowModelNotice": "Mas pinaglalawian pa ng @model ang iyong sagot... Ang ilang modelo ay tumatagal, mangyaring maghintay",
+  "assistantNoFinalAnswer": "Hindi ako makabuo ng pinal na sagot. Subukang muling iwasto ang iyong tanong.",
+  "assistantMcpError": "Hindi makakonekta sa Tafsir server. Suriin ang iyong internet connection at subukang muli.",
+  "assistantUnexpectedError": "May naganap na hindi inaasahang error. Pakiusap subukang muli.",
+  "assistantRateLimit": "Na-exceed na ang limitasyon ng paggamit para sa model na ito. Subukan ang ibang model o maghintay sandali.",
+  "assistantPaymentRequired": "Ubos na ang libreng quota para sa model na ito. Pumili ng ibang model sa listahan.",
+  "assistantInvalidKey": "Hindi wastong API key. Suriin ang mga key sa .env file.",
+  "assistantModelUnavailable": "Hindi available ngayon ang model na ito. Pumili ng ibang model sa listahan.",
+  "assistantOverloaded": "Busy ngayon ang server. Subukang muli pagkalipas ng ilang sandali.",
+  "assistantTooLarge": "Masyadong mahaba ang tanong. Subukang paliitin ito.",
+  "assistantGenericError": "Hindi makakuha ng sagot mula sa model. Subukang muli o pumili ng ibang model.",
+  "assistantNoData": "Walang available na data para sa query na ito sa ngayon.",
+  "midad": "Midad",
+  "deviceSync": "Pag-sync ng mga device",
+  "@deviceSync": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "deviceSyncDesc": "I-sync ang iyong mga bookmark, adhkar, plano, at setting sa iba pang device gamit ang QR code — walang account",
+  "@deviceSyncDesc": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "createSyncGroup": "Gumawa ng sync group",
+  "@createSyncGroup": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "joinSyncGroup": "Sumali sa pamamagitan ng pag-scan ng QR code",
+  "@joinSyncGroup": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "enterSyncCodeManually": "O i-type manually ang sync code",
+  "@enterSyncCodeManually": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "syncCodeHint": "Sync code",
+  "@syncCodeHint": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "joinWithCode": "Sumali gamit ang code",
+  "@joinWithCode": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "scanQrTitle": "I-scan ang QR code",
+  "@scanQrTitle": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "scanQrInstruction": "Ituro ang camera sa code na nakikita sa iyong ibang device",
+  "@scanQrInstruction": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "cameraPermissionDenied": "Kailangan ng camera permission ang pag-scan — i-type na lang ang code",
+  "@cameraPermissionDenied": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "pairingQrTitle": "Pairing code ng device na ito",
+  "@pairingQrTitle": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "pairingQrHint": "I-scan ang code na ito mula sa iyong ibang device para sumali sa grupo",
+  "@pairingQrHint": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "devicesConnected": "Mga konektadong device",
+  "@devicesConnected": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "lastSync": "Huling pag-sync",
+  "@lastSync": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "syncNow": "I-sync ngayon",
+  "@syncNow": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "syncing": "Nagsi-sync…",
+  "@syncing": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "resetSync": "Alisin ang sync ng device na ito",
+  "@resetSync": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "resetSyncConfirm": "Mawawala ang device na ito sa sync group. Mananatili ang iyong lokal na data. Magpatuloy?",
+  "@resetSyncConfirm": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "copySyncCode": "Kopyahin ang sync code",
+  "@copySyncCode": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "syncCreateError": "Hindi nagawa ang grupo — tingnan ang koneksyon",
+  "@syncCreateError": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "syncJoinFailed": "Hindi nakasali — tingnan ang code at koneksyon",
+  "@syncJoinFailed": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "syncRoomFull": "Puno na ang grupo (max 5 device)",
+  "@syncRoomFull": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "syncRoomNotFound": "Mali o expired na code",
+  "@syncRoomNotFound": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "invalidSyncCode": "Maling code",
+  "@invalidSyncCode": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "neverSynced": "Hindi pa kailanman na-sync",
+  "@neverSynced": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "confirm": "Kumpirmahin",
+  "@confirm": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "syncCompleted": "Natapos ang pag-sync",
+  "@syncCompleted": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "syncFailed": "Nabigo ang pag-sync — tingnan ang koneksyon",
+  "@syncFailed": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tasmeaa": "Pagsaulo",
+  "tasmeeStartRecording": "Simulan ang pagsaulo",
+  "tasmeeStopRecording": "Itigil ang pagtatala",
+  "tasmeeRecording": "Nagpapasaulo",
+  "tasmeeProcessing": "Sinusuri ang pagbasa",
+  "tasmeeConnecting": "Kumukonekta",
+  "tasmeeDescription": "Ang iyong personal na tutor sa pagmememorize at pagbasa",
+  "tasmeePreparingEngine": "Inihahanda ang engine",
+  "tasmeeDownloadingModel": "Nagda-download ng modelo",
+  "tasmeeShowWords": "Ipakita ang mga salita",
+  "tasmeeHideWords": "Itago ang mga salita",
+  "tasmeeRetry": "Ulitin ang pagsaulo",
+  "tasmeeSettings": "Mga setting ng pagsaulo",
+  "tasmeeResultTitle": "Resulta ng pagsaulo",
+  "tasmeeNoErrors": "Magaling! Walang mali",
+  "tasmeeTotal": "Kabuuan",
+  "tasmeeTajweed": "Tajweed",
+  "tasmeePronunciation": "Pagbigkas",
+  "tasmeeTashkeel": "Tashkeel",
+  "tasmeeExpected": "Inaasahan",
+  "tasmeeActual": "Nabasa",
+  "tasmeeInsert": "Karagdagan",
+  "tasmeeDelete": "Kulang",
+  "tasmeeReplace": "Pinalit",
+  "tasmeeNoMatch": "Hindi nakilala ang pagbasa, subukan muli na mas malinaw",
+  "tasmeeExit": "Lumabas",
+  "tasmeeResultsPages": "Natapos na pahina",
+  "tasmeeNoResults": "Wala pang naka-save na resulta — kumpletuhin ang isang pahina at lalabas dito",
+  "tasmeePage": "Pahina",
+  "tasmeeErrorsCount": "mali",
+  "tasmeeResultDeleted": "Natanggal ang resulta",
+  "tasmeeModeTitle": "Mode ng tasmi",
+  "tasmeeModeTasmee": "Tasmi",
+  "tasmeeModeTasmeeDesc": "Nakatago ang mga salita at lumalabas habang bumibigkas ka",
+  "tasmeeModeCorrector": "Tagapagtama ng pagbigkas",
+  "tasmeeModeCorrectorDesc": "Nakikita ang mga ayah na may agarang pagtama sa maling salita hanggang maging tama",
+  "tasmeeModeTeacher": "Guro ng Quran",
+  "tasmeeModeTeacherDesc": "Binibigkas ng qari ang ayah, pagkatapos ay ulitin mo hanggang sa ma-master",
+  "tasmeeCorrectWord": "Itama ang salita",
+  "tasmeePlayWord": "I-play ang salita",
+  "tasmeeRepeatWord": "Ulitin ang salita",
+  "tasmeeRepeatHint": "Makinig sa pagbigkas pagkatapos pindutin ang mic at ulitin",
+  "tasmeeRepeatWithContext": "Basahin ang naunang salita “@word” kasama ang salitang ito",
+  "tasmeeListeningWord": "Nakikinig… sabihin ang salita",
+  "tasmeeTryAgain": "Hindi pa tama — makinig at subukang muli",
+  "tasmeeAutoSkippedWord": "Laktawan ang salita pagkatapos ng @total pagtatangka — ipagpatuloy ang pagbabasa",
+  "tasmeeRetryAttemptOf": "Pagtatangka @attempt ng @total",
+  "tasmeeSkipWord": "Laktawan ang salita",
+  "tasmeeNonBlockingCorrector": "Ipagpatuloy ang pag-recite nang walang correction sheet",
+  "tasmeeStrictness": "Katigasan ng pagwawasto",
+  "tasmeeStrictnessStrict": "Mahigpit",
+  "tasmeeStrictnessBalanced": "Balanse",
+  "tasmeeStrictnessLenient": "Maluwag",
+  "tasmeeWordCorrect": "Magaling! Tamang binigkas",
+  "tasmeeTeacherQariPlaying": "Nagbibigkas ang qari…",
+  "tasmeeTeacherYourTurn": "Ikaw naman — bigkasin ang ayah",
+  "tasmeeTeacherPageDone": "Na-master ang pahina, galing!",
+  "tasmeeTeacherPlayFailed": "Hindi mapatugtog ang qari — tingnan ang koneksyon at subukang muli",
+  "tasmeeLocalModel": "Lokal na modelo ng pagwawasto",
+  "tasmeeModelReady": "Handa na",
+  "audioManager": "Pamamahala ng Audio"
+}
