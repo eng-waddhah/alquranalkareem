@@ -1,2 +1,2 @@
-# klencod-flutter-alquranalkareem
+# alquranalkareem
 Project created by KLENCOD IDE
